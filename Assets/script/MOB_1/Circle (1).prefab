@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 6673182821263154231}
   - component: {fileID: 7744846599674336505}
   - component: {fileID: 5665639990593755338}
+  - component: {fileID: -773488158505961362}
   m_Layer: 0
   m_Name: Circle (1)
   m_TagString: Untagged
@@ -156,3 +157,16 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &-773488158505961362
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2684821360922179512}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 45781a83d484e3943a54d6116cc31a2d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::bullet_damage
+  player: {fileID: 0}
