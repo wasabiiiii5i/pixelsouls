@@ -28,7 +28,7 @@ public class Health : MonoBehaviour
             else
             {
                 if (player != null)
-                    player.scoring += 20;
+                    player.scoring += 30;
 
                 Destroy(gameObject);
             }

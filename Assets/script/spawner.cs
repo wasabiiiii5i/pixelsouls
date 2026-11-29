@@ -4,6 +4,7 @@ using UnityEngine;
 public class spawner : MonoBehaviour
 {
     public GameObject enemiesPrefab;
+    public GameObject enemiesPrefab2;
     public float spawnRate;
     public float spawnDistance;
     public float timeSpawn;
@@ -25,5 +26,6 @@ public class spawner : MonoBehaviour
         spawnPosition += (Vector2)transform.position;
 
         Instantiate(enemiesPrefab, spawnPosition, Quaternion.identity);
+        Instantiate(enemiesPrefab2, spawnPosition, Quaternion.identity);
     }
 }
