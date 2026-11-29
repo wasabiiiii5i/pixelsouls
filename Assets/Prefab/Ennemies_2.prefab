@@ -10,11 +10,13 @@ GameObject:
   m_Component:
   - component: {fileID: 6974436739394512145}
   - component: {fileID: 7191199561647182479}
-  - component: {fileID: -4856274888665341665}
-  - component: {fileID: -7453373349876004358}
-  - component: {fileID: 1075269564454843157}
   - component: {fileID: -4220158503845732764}
   - component: {fileID: -53263569847424986}
+  - component: {fileID: 4160551606059816322}
+  - component: {fileID: -4313378412654659793}
+  - component: {fileID: -6493626316739027519}
+  - component: {fileID: 4762049100809932282}
+  - component: {fileID: -9154563386523504516}
   m_Layer: 0
   m_Name: Ennemies_2
   m_TagString: Untagged
@@ -96,55 +98,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!114 &-4856274888665341665
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7711307288328645724}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4f4879e807577e14a8b0ee237f42d63a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Enemies
-  moveSpeed: 1
-  player: {fileID: 3775000529624147549, guid: 19d04c865e3fee0408d6e0d57991e357, type: 3}
---- !u!114 &-7453373349876004358
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7711307288328645724}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 66d01ad59309b1046a5cbfe87f7c3962, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::EnemmisAi
---- !u!114 &1075269564454843157
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7711307288328645724}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 81d2ad788dab5904fba68510863b9cfb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::shooter
-  bulletPrefab: {fileID: 2684821360922179512, guid: 82950473ada8e224ca4e92a188afd990, type: 3}
-  bulletMoveSpeed: 4
-  burstCount: 1
-  projectilesPerBurst: 1
-  angleSpread: 0
-  startingDistance: 0.1
-  timeBetweenBurst: 0
-  restTime: 1
-  stagger: 0
-  oscillate: 0
-  forward: 0
 --- !u!50 &-4220158503845732764
 Rigidbody2D:
   serializedVersion: 5
@@ -202,7 +155,7 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
@@ -218,3 +171,88 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 2}
   m_EdgeRadius: 0
+--- !u!114 &4160551606059816322
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7711307288328645724}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4ab22170f3c74a46855f7a43d21f0aa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Health
+  hp: 3
+--- !u!114 &-4313378412654659793
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7711307288328645724}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81d2ad788dab5904fba68510863b9cfb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::shooter
+  bulletPrefab: {fileID: 2684821360922179512, guid: 82950473ada8e224ca4e92a188afd990, type: 3}
+  bulletMoveSpeed: 4
+  burstCount: 1
+  projectilesPerBurst: 1
+  angleSpread: 0
+  startingDistance: 1
+  timeBetweenBurst: 0
+  restTime: 3
+  stagger: 0
+  oscillate: 0
+  forward: 0
+--- !u!114 &-6493626316739027519
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7711307288328645724}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66d01ad59309b1046a5cbfe87f7c3962, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemmisAi
+--- !u!114 &4762049100809932282
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7711307288328645724}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f4879e807577e14a8b0ee237f42d63a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Enemies
+  moveSpeed: 1
+  player: {fileID: 3775000529624147549, guid: 19d04c865e3fee0408d6e0d57991e357, type: 3}
+  animator: {fileID: -9154563386523504516}
+--- !u!95 &-9154563386523504516
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7711307288328645724}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: c5b24b093dea5c242bd91d93fb9ba5cb, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0

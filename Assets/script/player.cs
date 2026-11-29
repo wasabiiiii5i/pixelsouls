@@ -118,6 +118,7 @@ public class Player : MonoBehaviour
                 animator.SetFloat("horizontal", movementInput.x);
                 animator.SetFloat("vertical", movementInput.y);
                 animator.SetBool("walk", true);
+
             }
             else
             {
@@ -157,14 +158,21 @@ public class Player : MonoBehaviour
             movementInput != Vector2.zero &&
             Stamina >= RollCost)
         {
+            if (animator != null)
+            {
+                animator.SetBool("Roll", true);
+            }
             Stamina -= RollCost;
 
             isRolling = true;
             rollTimer = rollDuration;
             rollDirection = movementInput;
 
-            if (animator != null)
-                animator.SetTrigger("Roll");
+            return;
+        }
+        if (animator != null)
+        {
+            animator.SetBool("Roll", false);
         }
     }
 
@@ -191,7 +199,16 @@ public class Player : MonoBehaviour
             return;
 
         if (!Mouse.current.leftButton.wasPressedThisFrame)
-            return;
+            if (animator != null)
+            {
+                animator.SetBool("Attack", false);
+                return;
+            }
+        if (animator != null)
+        {
+            animator.SetBool("Attack", true);
+        }
+
 
         if (attackEffect != null)
         {
