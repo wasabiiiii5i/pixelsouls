@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class Health : MonoBehaviour
 {
@@ -10,7 +11,10 @@ public class Health : MonoBehaviour
 
         if (hp <= 0)
         {
-            Destroy(gameObject);
+            if (CompareTag("Player"))
+                SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+            else
+                Destroy(gameObject); 
         }
     }
 }
