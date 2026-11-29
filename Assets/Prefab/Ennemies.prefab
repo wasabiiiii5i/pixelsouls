@@ -182,6 +182,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Enemies
   moveSpeed: 2
   player: {fileID: 3775000529624147549, guid: 19d04c865e3fee0408d6e0d57991e357, type: 3}
+  animator: {fileID: 505773215445243155}
 --- !u!95 &505773215445243155
 Animator:
   serializedVersion: 7
