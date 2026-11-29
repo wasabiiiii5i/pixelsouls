@@ -16,6 +16,7 @@ public class spawner : MonoBehaviour
         if (timeSpawn >= spawnRate) 
         {
             SpawnEnemies();
+            SpawnEnemies2();
             timeSpawn = 0f;
         }
     }
@@ -26,6 +27,12 @@ public class spawner : MonoBehaviour
         spawnPosition += (Vector2)transform.position;
 
         Instantiate(enemiesPrefab, spawnPosition, Quaternion.identity);
+    }
+
+    void SpawnEnemies2()
+    {
+        Vector2 spawnPosition = Random.insideUnitCircle.normalized * spawnDistance;
+        spawnPosition += (Vector2)transform.position;
         Instantiate(enemiesPrefab2, spawnPosition, Quaternion.identity);
     }
 }
