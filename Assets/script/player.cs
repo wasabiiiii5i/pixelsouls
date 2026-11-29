@@ -37,6 +37,7 @@ public class Player : MonoBehaviour
     private Vector2 rollDirection;
 
     public bool IsRolling => isRolling;
+    public float scoring = 0f;
 
     private void Awake()
     {

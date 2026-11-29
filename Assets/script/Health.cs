@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.SocialPlatforms.Impl;
 
 public class Health : MonoBehaviour
 {
@@ -20,10 +21,12 @@ public class Health : MonoBehaviour
 
         if (hp <= 0)
         {
+            player.scoring += 30;
             if (CompareTag("Player"))
                 SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
             else
                 Destroy(gameObject);
+          
         }
     }
 }
