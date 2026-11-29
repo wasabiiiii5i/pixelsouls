@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6265457984130062252}
   - component: {fileID: 8606813414979969726}
+  - component: {fileID: 519553446903187796}
   m_Layer: 0
   m_Name: Spawners
   m_TagString: Untagged
@@ -91,3 +92,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &519553446903187796
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8545373493987101719}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e44cfb76f5bb8b54cb1bc7208b306244, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::spawner
+  enemiesPrefab: {fileID: 1592127315580199428, guid: 9970d6b3bf6911448b7b5e01da5c70e4, type: 3}
+  spawnRate: 3
+  spawnDistance: 2
+  timeSpawn: 0

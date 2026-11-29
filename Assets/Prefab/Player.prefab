@@ -206,4 +206,4 @@ MonoBehaviour:
   attackEffect: {fileID: 0}
   walkSpeed: 4
   sprintSpeed: 8
-  animator: {fileID: 0}
+  animator: {fileID: 9018276813509689676}
