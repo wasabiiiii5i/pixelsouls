@@ -4,9 +4,18 @@ using UnityEngine.SceneManagement;
 public class Health : MonoBehaviour
 {
     public int hp = 10;
+    Player player;
+
+    private void Awake()
+    {
+        player = GetComponent<Player>();
+    }
 
     public void TakeDamage(int damage)
     {
+        if (player != null && player.IsRolling)
+            return;
+
         hp -= damage;
 
         if (hp <= 0)
@@ -14,7 +23,7 @@ public class Health : MonoBehaviour
             if (CompareTag("Player"))
                 SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
             else
-                Destroy(gameObject); 
+                Destroy(gameObject);
         }
     }
 }

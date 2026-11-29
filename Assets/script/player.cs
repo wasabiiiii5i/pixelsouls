@@ -12,8 +12,11 @@ public class Player : MonoBehaviour
     public float walkSpeed = 4f;
     public float sprintSpeed = 10f;
 
-    [Header("Stamina")]
+    [Header("Roll")]
+    public float rollSpeed = 15f;
+    public float rollDuration = 0.2f;
 
+    [Header("Stamina")]
     public float MaxStamina = 100f;
     public float Stamina;
     public float RunCost = 10f;
@@ -26,7 +29,14 @@ public class Player : MonoBehaviour
 
     private Rigidbody2D rb;
     private Vector2 movementInput;
+
     private bool isSprinting;
+    private bool isRolling;
+
+    private float rollTimer;
+    private Vector2 rollDirection;
+
+    public bool IsRolling => isRolling;
 
     private void Awake()
     {
@@ -43,14 +53,36 @@ public class Player : MonoBehaviour
 
     private void Update()
     {
-        RollInput();
-        SprintInput();
-        WalkInput();
-        AttackInput();
+        RegenerateStamina();
+
+        if (!isRolling)
+        {
+            WalkInput();
+            SprintInput();
+            RollInput();
+            AttackInput();
+        }
+
+        UpdateStaminaBar();
     }
 
     private void FixedUpdate()
     {
+        if (isRolling)
+        {
+            rb.linearVelocity = rollDirection * rollSpeed;
+
+            rollTimer -= Time.fixedDeltaTime;
+
+            if (rollTimer <= 0)
+            {
+                isRolling = false;
+                rb.linearVelocity = Vector2.zero;
+            }
+
+            return;
+        }
+
         float speed = isSprinting ? sprintSpeed : walkSpeed;
         rb.linearVelocity = movementInput * speed;
     }
@@ -76,17 +108,20 @@ public class Player : MonoBehaviour
 
         movementInput = movementInput.normalized;
 
-        animator.speed = isSprinting ? 2f : 1f;
+        if (animator != null)
+        {
+            animator.speed = isSprinting ? 2f : 1f;
 
-        if (movementInput != Vector2.zero)
-        {
-            animator.SetFloat("horizontal", movementInput.x);
-            animator.SetFloat("vertical", movementInput.y);
-            animator.SetBool("walk", true);
-        }
-        else
-        {
-            animator.SetBool("walk", false);
+            if (movementInput != Vector2.zero)
+            {
+                animator.SetFloat("horizontal", movementInput.x);
+                animator.SetFloat("vertical", movementInput.y);
+                animator.SetBool("walk", true);
+            }
+            else
+            {
+                animator.SetBool("walk", false);
+            }
         }
     }
 
@@ -104,9 +139,7 @@ public class Player : MonoBehaviour
             isSprinting = true;
 
             Stamina -= RunCost * Time.deltaTime;
-
-            if (Stamina < 0)
-                Stamina = 0;
+            Stamina = Mathf.Clamp(Stamina, 0, MaxStamina);
         }
         else
         {
@@ -120,10 +153,35 @@ public class Player : MonoBehaviour
             return;
 
         if (Keyboard.current.spaceKey.wasPressedThisFrame &&
+            movementInput != Vector2.zero &&
             Stamina >= RollCost)
         {
             Stamina -= RollCost;
+
+            isRolling = true;
+            rollTimer = rollDuration;
+            rollDirection = movementInput;
+
+            if (animator != null)
+                animator.SetTrigger("Roll");
         }
+    }
+
+    private void RegenerateStamina()
+    {
+        if (!isSprinting &&
+            !isRolling &&
+            Stamina < MaxStamina)
+        {
+            Stamina += StaminaRegen * Time.deltaTime;
+            Stamina = Mathf.Clamp(Stamina, 0, MaxStamina);
+        }
+    }
+
+    private void UpdateStaminaBar()
+    {
+        if (StaminaBar != null)
+            StaminaBar.fillAmount = Stamina / MaxStamina;
     }
 
     private void AttackInput()
