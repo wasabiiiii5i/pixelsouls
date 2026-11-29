@@ -1,0 +1,256 @@
+fileFormatVersion: 2
+guid: c773d3298d4e0f441bd772fc86147093
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1434543237371878730
+    second: Healthbar_Gauge_0
+  - first:
+      213: -5179490255214680161
+    second: Healthbar_Gauge_1
+  - first:
+      213: 3788175567487498737
+    second: Healthbar_Gauge_2
+  - first:
+      213: -2811243236541285345
+    second: Healthbar_Gauge_3
+  - first:
+      213: -7471150648995043391
+    second: Healthbar_Gauge_4
+  - first:
+      213: 1314539509255589728
+    second: Healthbar_Gauge_5
+  - first:
+      213: 8437669234875735521
+    second: Healthbar_Gauge_6
+  - first:
+      213: -6772560892443089156
+    second: Healthbar_Gauge_7
+  - first:
+      213: 7512633757186927139
+    second: Healthbar_Gauge_8
+  - first:
+      213: 5366538862351349528
+    second: Healthbar_Gauge_9
+  - first:
+      213: -2281688933206462950
+    second: Healthbar_Gauge_10
+  - first:
+      213: -4060755442153020327
+    second: Healthbar_Gauge_11
+  - first:
+      213: -6644668495154422398
+    second: Healthbar_Gauge_12
+  - first:
+      213: -4585744142879634305
+    second: Healthbar_Gauge_13
+  - first:
+      213: 4269325496616872811
+    second: Healthbar_Gauge_14
+  - first:
+      213: 471124321559057964
+    second: Healthbar_Gauge_15
+  - first:
+      213: 1087868246962570662
+    second: Healthbar_Gauge_16
+  - first:
+      213: -5509640944219310371
+    second: Healthbar_Gauge_17
+  - first:
+      213: -6480125784885767457
+    second: Healthbar_Gauge_18
+  - first:
+      213: 7314301379135271307
+    second: Healthbar_Gauge_19
+  - first:
+      213: 9052760822657902579
+    second: Healthbar_Gauge_20
+  - first:
+      213: -4703064211626628867
+    second: Healthbar_Gauge_21
+  - first:
+      213: -3661634730589949854
+    second: Healthbar_Gauge_22
+  - first:
+      213: -106424208778711335
+    second: Healthbar_Gauge_23
+  - first:
+      213: -973962887665833557
+    second: Healthbar_Gauge_24
+  - first:
+      213: -2255789692472503624
+    second: Healthbar_Gauge_25
+  - first:
+      213: 7005725500200372887
+    second: Healthbar_Gauge_26
+  - first:
+      213: -2829047815609898960
+    second: Healthbar_Gauge_27
+  - first:
+      213: 2698636584754782324
+    second: Healthbar_Gauge_28
+  - first:
+      213: -8439793598298383033
+    second: Healthbar_Gauge_29
+  - first:
+      213: 3079429929548367298
+    second: Healthbar_Gauge_30
+  - first:
+      213: -1435030186701229709
+    second: Healthbar_Gauge_31
+  - first:
+      213: 1477021397129184201
+    second: Healthbar_Gauge_32
+  - first:
+      213: 4339530052722045763
+    second: Healthbar_Gauge_33
+  - first:
+      213: 3187467576861828075
+    second: Healthbar_Gauge_34
+  - first:
+      213: -6441074159414303867
+    second: Healthbar_Gauge_35
+  - first:
+      213: 9078810944082065546
+    second: Healthbar_Gauge_36
+  - first:
+      213: -6785816621561994900
+    second: Healthbar_Gauge_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Healthbar_Gauge_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1920
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b2a281b68a771ce0800000000000000
+      internalID: -1434543237371878730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 55ee5d7b7fce9ec4f84941f29ca39652
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1920.0,"y":1080.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Healthbar_Gauge_0: -1434543237371878730
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
