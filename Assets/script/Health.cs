@@ -3,13 +3,18 @@ using UnityEngine.SceneManagement;
 
 public class Health : MonoBehaviour
 {
-    public int hp = 10;
+    public int maxHp = 10;
+    public int hp;
 
     private Player player;
 
     private void Awake()
     {
         player = FindFirstObjectByType<Player>();
+    }
+    private void Start()
+    {
+        hp = maxHp;
     }
 
     public void TakeDamage(int damage)
