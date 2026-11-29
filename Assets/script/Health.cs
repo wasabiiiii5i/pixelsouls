@@ -1,15 +1,15 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using UnityEngine.SocialPlatforms.Impl;
 
 public class Health : MonoBehaviour
 {
     public int hp = 10;
-    Player player;
+
+    private Player player;
 
     private void Awake()
     {
-        player = GetComponent<Player>();
+        player = FindFirstObjectByType<Player>();
     }
 
     public void TakeDamage(int damage)
@@ -21,12 +21,17 @@ public class Health : MonoBehaviour
 
         if (hp <= 0)
         {
-      
             if (CompareTag("Player"))
+            {
                 SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+            }
             else
+            {
+                if (player != null)
+                    player.scoring += 20;
+
                 Destroy(gameObject);
-          
+            }
         }
     }
 }
