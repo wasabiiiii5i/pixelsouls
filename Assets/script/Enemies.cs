@@ -1,3 +1,4 @@
+using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 
 public class Enemies : MonoBehaviour
@@ -5,9 +6,12 @@ public class Enemies : MonoBehaviour
     public float moveSpeed;
     private float saveSpeed;
     public Transform player;
+    public Animator animator;
+    private Rigidbody2D ennemyrigidbody = null;
 
-    void Start()
+    private void Awake()
     {
+        ennemyrigidbody = GetComponent<Rigidbody2D>();
         player = GameObject.FindGameObjectWithTag("Player").transform;
     }
 
@@ -17,12 +21,11 @@ public class Enemies : MonoBehaviour
         {
             moveSpeed = saveSpeed;
         }
+        Vector2 playerDirection = (player.transform.position - transform.position).normalized;
+        ennemyrigidbody.MovePosition(ennemyrigidbody.position + playerDirection * (moveSpeed * Time.fixedDeltaTime));
+        animator.SetFloat("horizontal", playerDirection.x);
+        animator.SetFloat("vertical", playerDirection.y);
 
-        transform.position = Vector2.MoveTowards(
-            transform.position,
-            player.position,
-            moveSpeed * Time.deltaTime
-        );
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
