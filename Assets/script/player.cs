@@ -1,7 +1,8 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.UI;
 
-public class Player2 : MonoBehaviour
+public class Player : MonoBehaviour
 {
     [Header("Combat")]
     public int damage = 1;
@@ -11,8 +12,17 @@ public class Player2 : MonoBehaviour
     public float walkSpeed = 4f;
     public float sprintSpeed = 10f;
 
+    [Header("Stamina")]
+
+    public float MaxStamina = 100f;
+    public float Stamina;
+    public float RunCost = 10f;
+    public float RollCost = 20f;
+    public float StaminaRegen = 15f;
+
     [Header("References")]
     public Animator animator;
+    public Image StaminaBar;
 
     private Rigidbody2D rb;
     private Vector2 movementInput;
@@ -23,8 +33,17 @@ public class Player2 : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
     }
 
+    private void Start()
+    {
+        Stamina = MaxStamina;
+
+        if (StaminaBar != null)
+            StaminaBar.fillAmount = 1f;
+    }
+
     private void Update()
     {
+        RollInput();
         SprintInput();
         WalkInput();
         AttackInput();
@@ -33,7 +52,6 @@ public class Player2 : MonoBehaviour
     private void FixedUpdate()
     {
         float speed = isSprinting ? sprintSpeed : walkSpeed;
-
         rb.linearVelocity = movementInput * speed;
     }
 
@@ -58,13 +76,13 @@ public class Player2 : MonoBehaviour
 
         movementInput = movementInput.normalized;
 
+        animator.speed = isSprinting ? 2f : 1f;
+
         if (movementInput != Vector2.zero)
         {
             animator.SetFloat("horizontal", movementInput.x);
             animator.SetFloat("vertical", movementInput.y);
             animator.SetBool("walk", true);
-
-            animator.speed = isSprinting ? 2f : 1f;
         }
         else
         {
@@ -77,7 +95,35 @@ public class Player2 : MonoBehaviour
         if (Keyboard.current == null)
             return;
 
-        isSprinting = Keyboard.current.spaceKey.isPressed;
+        bool moving = movementInput != Vector2.zero;
+
+        if (Keyboard.current.leftShiftKey.isPressed &&
+            moving &&
+            Stamina > 0)
+        {
+            isSprinting = true;
+
+            Stamina -= RunCost * Time.deltaTime;
+
+            if (Stamina < 0)
+                Stamina = 0;
+        }
+        else
+        {
+            isSprinting = false;
+        }
+    }
+
+    private void RollInput()
+    {
+        if (Keyboard.current == null)
+            return;
+
+        if (Keyboard.current.spaceKey.wasPressedThisFrame &&
+            Stamina >= RollCost)
+        {
+            Stamina -= RollCost;
+        }
     }
 
     private void AttackInput()
@@ -93,9 +139,7 @@ public class Player2 : MonoBehaviour
             attackEffect.Play();
 
             if (movementInput != Vector2.zero)
-            {
                 attackEffect.transform.right = movementInput;
-            }
         }
 
         Vector3 direction = movementInput;
@@ -122,9 +166,7 @@ public class Player2 : MonoBehaviour
             Health health = hit.transform.GetComponent<Health>();
 
             if (health != null)
-            {
                 health.TakeDamage(damage);
-            }
         }
     }
 }
