@@ -216,6 +216,7 @@ MonoBehaviour:
   StaminaRegen: 15
   animator: {fileID: 9018276813509689676}
   StaminaBar: {fileID: 0}
+  HealthBar: {fileID: 0}
   scoring: 0
 --- !u!114 &7950805097178527302
 MonoBehaviour:
@@ -230,3 +231,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Health
   hp: 10
+  isPlayer: 1

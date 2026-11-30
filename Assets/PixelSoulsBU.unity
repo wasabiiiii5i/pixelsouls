@@ -391,7 +391,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1001 &935619411
+--- !u!1001 &838029475
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -399,6 +399,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1365872395562625062, guid: 48ba2390ffb269545995b69541655ee4, type: 3}
+      propertyPath: playerHealth
+      value: 
+      objectReference: {fileID: 1929562758}
     - target: {fileID: 4047198581417572970, guid: 48ba2390ffb269545995b69541655ee4, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -479,11 +483,28 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4349124384289281477, guid: 48ba2390ffb269545995b69541655ee4, type: 3}
+      propertyPath: m_Type
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4349124384289281477, guid: 48ba2390ffb269545995b69541655ee4, type: 3}
+      propertyPath: m_FillMethod
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4349124384289281477, guid: 48ba2390ffb269545995b69541655ee4, type: 3}
+      propertyPath: m_RaycastTarget
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4964578398119041146, guid: 48ba2390ffb269545995b69541655ee4, type: 3}
+      propertyPath: m_RaycastTarget
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8824868133928981319, guid: 48ba2390ffb269545995b69541655ee4, type: 3}
       propertyPath: m_Name
-      value: Healthbar
+      value: UI
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1365872395562625062, guid: 48ba2390ffb269545995b69541655ee4, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -4500,6 +4521,17 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &1491074934 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5300265280919064687, guid: 48ba2390ffb269545995b69541655ee4, type: 3}
+  m_PrefabInstance: {fileID: 838029475}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1001 &1769218427
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4516,6 +4548,10 @@ PrefabInstance:
       propertyPath: m_GravityScale
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -949150691954240146, guid: 19d04c865e3fee0408d6e0d57991e357, type: 3}
+      propertyPath: StaminaBar
+      value: 
+      objectReference: {fileID: 1491074934}
     - target: {fileID: 1146313206014344480, guid: 19d04c865e3fee0408d6e0d57991e357, type: 3}
       propertyPath: m_Name
       value: Player
@@ -4576,6 +4612,17 @@ PrefabInstance:
       addedObject: {fileID: 519420032}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 19d04c865e3fee0408d6e0d57991e357, type: 3}
+--- !u!114 &1929562758 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4964578398119041146, guid: 48ba2390ffb269545995b69541655ee4, type: 3}
+  m_PrefabInstance: {fileID: 838029475}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1 &2017275154
 GameObject:
   m_ObjectHideFlags: 0
@@ -8702,8 +8749,8 @@ TilemapCollider2D:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
-  - {fileID: 935619411}
   - {fileID: 619394802}
   - {fileID: 419791204}
   - {fileID: 1769218427}
   - {fileID: 1153618351}
+  - {fileID: 838029475}
