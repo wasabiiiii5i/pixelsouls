@@ -9,7 +9,6 @@ public class Health : MonoBehaviour
     public int hp = 10;
     private int maxHp =0;
     public int point =0;
-
     public bool isPlayer = false;
     private Player player;
     private UI_Manager uiManager = null;
@@ -49,7 +48,7 @@ public class Health : MonoBehaviour
             {
                 if (player != null)
                     uiManager.AddScore(point);
-
+                uiManager.DeathEffect(transform.position);
                 Destroy(gameObject);
             }
         }

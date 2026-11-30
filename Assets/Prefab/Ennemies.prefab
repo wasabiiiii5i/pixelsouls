@@ -220,4 +220,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Health
   hp: 3
   point: 20
+  deathEffect: {fileID: 86956623802664837, guid: 2256b0608e253884087db99f3d605c33, type: 3}
   isPlayer: 0
