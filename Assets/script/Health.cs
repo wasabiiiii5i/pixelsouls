@@ -1,12 +1,14 @@
 using UnityEngine;
 using UnityEngine.Audio;
 using UnityEngine.SceneManagement;
+using UnityEngine.SocialPlatforms.Impl;
 using UnityEngine.UI;
 
 public class Health : MonoBehaviour
 {
     public int hp = 10;
-    public int maxHp =0;
+    private int maxHp =0;
+    public int point =0;
 
     public bool isPlayer = false;
     private Player player;
@@ -33,8 +35,7 @@ public class Health : MonoBehaviour
         if (isPlayer)
         {
             float healthRatio = (float)hp / maxHp;
-            Debug.Log(healthRatio);
-            Debug.Log(uiManager);
+
 
             uiManager.SetPlayerHealth(healthRatio);
         }
@@ -47,7 +48,7 @@ public class Health : MonoBehaviour
             else
             {
                 if (player != null)
-                    player.scoring += 30;
+                    uiManager.AddScore(point);
 
                 Destroy(gameObject);
             }
