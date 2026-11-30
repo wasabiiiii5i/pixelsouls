@@ -25,12 +25,7 @@ public class Player : MonoBehaviour
 
     [Header("References")]
     public Animator animator;
-<<<<<<< Updated upstream
     public Image StaminaBar;
-    public Image HealthBar;
-=======
-    public Image StaminaBar = null;
->>>>>>> Stashed changes
 
     private Rigidbody2D rb;
     private Vector2 movementInput;
@@ -70,11 +65,6 @@ public class Player : MonoBehaviour
         }
 
         UpdateStaminaBar();
-<<<<<<< Updated upstream
-        UpdateHealthBar();
-=======
-
->>>>>>> Stashed changes
     }
 
     private void FixedUpdate()
@@ -203,18 +193,6 @@ public class Player : MonoBehaviour
             StaminaBar.fillAmount = Stamina / MaxStamina;
     }
 
-<<<<<<< Updated upstream
-    private void UpdateHealthBar()
-    {
-        if (HealthBar != null && Health != null)
-        {
-            HealthBar.fillAmount = (float)Health.hp / Health.maxHp;
-        }
-    }
-=======
-
-
->>>>>>> Stashed changes
 
     private void AttackInput()
     {

@@ -5,12 +5,11 @@ using UnityEngine.UI;
 
 public class Health : MonoBehaviour
 {
-    public int maxHp = 10;
-    public int hp;
+    public int hp = 10;
+    public int maxHp =0;
 
     public bool isPlayer = false;
     private Player player;
-    private int maxHp = 0;
     private UI_Manager uiManager = null;
 
     private void Awake()
