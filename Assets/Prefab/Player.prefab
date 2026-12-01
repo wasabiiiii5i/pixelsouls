@@ -189,7 +189,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.6, y: 1.6}
+  m_Size: {x: 0.8, y: 1.1}
   m_EdgeRadius: 0
 --- !u!114 &-949150691954240146
 MonoBehaviour:
@@ -216,7 +216,6 @@ MonoBehaviour:
   StaminaRegen: 15
   animator: {fileID: 9018276813509689676}
   StaminaBar: {fileID: 0}
-  HealthBar: {fileID: 0}
   scoring: 0
 --- !u!114 &7950805097178527302
 MonoBehaviour:
@@ -231,4 +230,5 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Health
   hp: 10
+  point: 0
   isPlayer: 1
