@@ -1,3 +1,4 @@
+using NUnit.Framework.Internal;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
@@ -7,6 +8,8 @@ public class Player : MonoBehaviour
     [Header("Combat")]
     public int damage = 1;
     public ParticleSystem attackEffect;
+
+    private Material player_Material = null;
 
     [Header("Movement")]
     public float walkSpeed = 4f;
@@ -41,6 +44,7 @@ public class Player : MonoBehaviour
 
     private void Awake()
     {
+        player_Material = GetComponent<SpriteRenderer>().material;
         rb = GetComponent<Rigidbody2D>();
     }
 
@@ -161,6 +165,9 @@ public class Player : MonoBehaviour
             if (animator != null)
             {
                 animator.SetBool("Roll", true);
+                player_Material.SetInt("_EnableEffect", 1);
+                player_Material.SetInt("_EnableEffect2", 5);
+
             }
             Stamina -= RollCost;
 
@@ -168,11 +175,15 @@ public class Player : MonoBehaviour
             rollTimer = rollDuration;
             rollDirection = movementInput;
 
+
             return;
         }
         if (animator != null)
         {
             animator.SetBool("Roll", false);
+            player_Material.SetInt("_EnableEffect", 0);
+            player_Material.SetInt("_EnableEffect2", 0);
+
         }
     }
 

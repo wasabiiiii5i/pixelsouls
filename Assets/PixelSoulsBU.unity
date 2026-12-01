@@ -557,6 +557,10 @@ PrefabInstance:
       propertyPath: playerHealth
       value: 
       objectReference: {fileID: 1929562758}
+    - target: {fileID: 1365872395562625062, guid: 48ba2390ffb269545995b69541655ee4, type: 3}
+      propertyPath: DammageEffect
+      value: 
+      objectReference: {fileID: 5609847886717107789, guid: 0dade27c4da901445b15a9ee20c7e615, type: 3}
     - target: {fileID: 4047198581417572970, guid: 48ba2390ffb269545995b69541655ee4, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -675,11 +679,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 6265457984130062252, guid: d72b04cb4de34ff4888ac972ef26c65e, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -6.35
+      value: -2.17
       objectReference: {fileID: 0}
     - target: {fileID: 6265457984130062252, guid: d72b04cb4de34ff4888ac972ef26c65e, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.85
+      value: 1.95
       objectReference: {fileID: 0}
     - target: {fileID: 6265457984130062252, guid: d72b04cb4de34ff4888ac972ef26c65e, type: 3}
       propertyPath: m_LocalPosition.z
@@ -4756,6 +4760,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5811242468298744565, guid: 19d04c865e3fee0408d6e0d57991e357, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c42e9a4040d090346adb8fdf76f726e9, type: 2}
     - target: {fileID: 7053428277317061608, guid: 19d04c865e3fee0408d6e0d57991e357, type: 3}
       propertyPath: m_IsTrigger
       value: 0

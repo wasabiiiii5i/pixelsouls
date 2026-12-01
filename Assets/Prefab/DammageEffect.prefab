@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 5609847886717107789}
   - component: {fileID: 5165733869826104959}
   m_Layer: 0
-  m_Name: Particle System
+  m_Name: DammageEffect
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -43,7 +43,7 @@ ParticleSystem:
   serializedVersion: 8
   lengthInSec: 0.5
   simulationSpeed: 1
-  stopAction: 0
+  stopAction: 2
   cullingMode: 0
   ringBufferMode: 0
   ringBufferLoopRange: {x: 0, y: 1}
@@ -1487,15 +1487,15 @@ ParticleSystem:
     uvChannelMask: -1
     rowMode: 1
     sprites:
-    - sprite: {fileID: -6189289526238714443, guid: ff3559e83d8e4854f91e42259fcfc916, type: 3}
-    - sprite: {fileID: -7699328018653931357, guid: ff3559e83d8e4854f91e42259fcfc916, type: 3}
-    - sprite: {fileID: 1149955178, guid: ff3559e83d8e4854f91e42259fcfc916, type: 3}
-    - sprite: {fileID: 1790071917, guid: ff3559e83d8e4854f91e42259fcfc916, type: 3}
-    - sprite: {fileID: -186615623, guid: ff3559e83d8e4854f91e42259fcfc916, type: 3}
-    - sprite: {fileID: 1959382708, guid: ff3559e83d8e4854f91e42259fcfc916, type: 3}
-    - sprite: {fileID: 1684915820, guid: ff3559e83d8e4854f91e42259fcfc916, type: 3}
-    - sprite: {fileID: 1360371961, guid: ff3559e83d8e4854f91e42259fcfc916, type: 3}
-    - sprite: {fileID: 221279245, guid: ff3559e83d8e4854f91e42259fcfc916, type: 3}
+    - sprite: {fileID: 7681773813981338472, guid: 64d39b31060e00441a36dd964dc2e591, type: 3}
+    - sprite: {fileID: 9038165145296918804, guid: 64d39b31060e00441a36dd964dc2e591, type: 3}
+    - sprite: {fileID: 2485684132903402632, guid: 64d39b31060e00441a36dd964dc2e591, type: 3}
+    - sprite: {fileID: 5732882811081352894, guid: 64d39b31060e00441a36dd964dc2e591, type: 3}
+    - sprite: {fileID: -3865567556388663966, guid: 64d39b31060e00441a36dd964dc2e591, type: 3}
+    - sprite: {fileID: -1034774329606333192, guid: 64d39b31060e00441a36dd964dc2e591, type: 3}
+    - sprite: {fileID: -269468332, guid: 64d39b31060e00441a36dd964dc2e591, type: 3}
+    - sprite: {fileID: 669958879, guid: 64d39b31060e00441a36dd964dc2e591, type: 3}
+    - sprite: {fileID: 2084064279, guid: 64d39b31060e00441a36dd964dc2e591, type: 3}
     flipU: 0
     flipV: 0
   VelocityModule:

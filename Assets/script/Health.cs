@@ -30,6 +30,7 @@ public class Health : MonoBehaviour
             return;
 
         hp -= damage;
+        uiManager.DamageEffect(transform.position);
 
         if (isPlayer)
         {
